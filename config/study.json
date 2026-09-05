@@ -1,0 +1,15 @@
+{
+  "project": "ADHF urine-output landmark framework",
+  "seed": 20260903,
+  "landmark_hours": 6,
+  "response_start_hours": 6,
+  "response_end_hours": 24,
+  "development_database": "MIMIC-IV 3.1",
+  "external_database": "eICU-CRD 2.0",
+  "outcome_policy": "development lower quartile applied unchanged externally",
+  "dose_definition": "cumulative 0–6 h dose includes index dose",
+  "outer_folds": 5,
+  "input_path": null,
+  "output_dir": "outputs",
+  "demo_only": true
+}

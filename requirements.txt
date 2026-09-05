@@ -1,0 +1,4 @@
+# Scaffold environment, not the historical full-study environment.
+numpy>=1.24,<3
+pandas>=2,<3
+scikit-learn==1.6.1
